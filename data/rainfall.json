@@ -130,7 +130,7 @@
     }
   ],
   "note": "每次采集均重新检查当前实况，并按真实观测时间归入北京时间小时；同一小时取得更新的真实观测值时更新该小时记录。最近24小时图表仅在成功取得并验证逐小时实测值时补齐缺测；图表解析失败或源数据缺失时保留空值，不使用预测值、不复制相邻小时数据。",
-  "updated_at": "2026-11-30T05:14:00+08:00",
+  "updated_at": "2026-11-30T06:05:00+08:00",
   "regions": [
     {
       "name": "曲靖地区",
@@ -20268,12 +20268,12 @@
     {
       "city": "华宁",
       "code": "101290705",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20287,12 +20287,12 @@
     {
       "city": "宜良",
       "code": "101290106",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20306,12 +20306,12 @@
     {
       "city": "峨山",
       "code": "101290708",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20325,12 +20325,12 @@
     {
       "city": "建水",
       "code": "101290303",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20344,12 +20344,12 @@
     {
       "city": "开远",
       "code": "101290307",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20363,12 +20363,12 @@
     {
       "city": "弥勒",
       "code": "101290304",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20382,12 +20382,12 @@
     {
       "city": "曲靖",
       "code": "101290401",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20401,12 +20401,12 @@
     {
       "city": "江川",
       "code": "101290703",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20420,12 +20420,12 @@
     {
       "city": "泸西",
       "code": "101290311",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20439,12 +20439,12 @@
     {
       "city": "澄江",
       "code": "101290702",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20458,12 +20458,12 @@
     {
       "city": "玉溪",
       "code": "101290701",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20477,12 +20477,12 @@
     {
       "city": "石屏",
       "code": "101290302",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20496,12 +20496,12 @@
     {
       "city": "石林",
       "code": "101290107",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20515,12 +20515,12 @@
     {
       "city": "蒙自",
       "code": "101290309",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20534,12 +20534,12 @@
     {
       "city": "通海",
       "code": "101290704",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20553,12 +20553,12 @@
     {
       "city": "陆良",
       "code": "101290403",
-      "observed_at": "2026-11-30T05:00+08:00",
+      "observed_at": "2026-11-30T05:50+08:00",
       "date": "2026-11-30",
       "hour": 5,
-      "collected_at": "2026-11-30T05:14+08:00",
+      "collected_at": "2026-11-30T06:05+08:00",
       "collection_date": "2026-11-30",
-      "collection_hour": 5,
+      "collection_hour": 6,
       "observation_date": "2026-11-30",
       "observation_hour": 5,
       "rain_1h_mm": 0.0,
@@ -20571,8 +20571,8 @@
     }
   ],
   "last_collection": {
-    "checked_at": "2026-11-30T05:14+08:00",
-    "health_bucket": "2026-11-30T05:00+08:00",
+    "checked_at": "2026-11-30T06:05+08:00",
+    "health_bucket": "2026-11-30T06:00+08:00",
     "success_count": 16,
     "expected_count": 16,
     "failures": [],
@@ -20806,161 +20806,177 @@
   ],
   "missing_hours_report": {
     "timezone": "Asia/Shanghai (UTC+08:00)",
-    "window_start": "2026-11-29T06",
-    "window_end": "2026-11-30T05",
-    "generated_at": "2026-11-30T05:00+08:00",
-    "missing_hour_count": 16,
-    "covered_hour_count": 368,
+    "window_start": "2026-11-29T07",
+    "window_end": "2026-11-30T06",
+    "generated_at": "2026-11-30T06:00+08:00",
+    "missing_hour_count": 32,
+    "covered_hour_count": 352,
     "expected_hour_count": 384,
     "cities": [
       {
         "city": "曲靖",
         "code": "101290401",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "陆良",
         "code": "101290403",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "宜良",
         "code": "101290106",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "石林",
         "code": "101290107",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "澄江",
         "code": "101290702",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "江川",
         "code": "101290703",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "玉溪",
         "code": "101290701",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "峨山",
         "code": "101290708",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "通海",
         "code": "101290704",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "华宁",
         "code": "101290705",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "建水",
         "code": "101290303",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "蒙自",
         "code": "101290309",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "石屏",
         "code": "101290302",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T14"
+          "2026-11-29T14",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "开远",
         "code": "101290307",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "弥勒",
         "code": "101290304",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       },
       {
         "city": "泸西",
         "code": "101290311",
-        "coverage": 23,
+        "coverage": 22,
         "expected": 24,
         "missing_hours": [
-          "2026-11-29T15"
+          "2026-11-29T15",
+          "2026-11-30T06"
         ]
       }
     ]
   },
   "backfill_report": {
-    "checked_at": "2026-11-30T05:14+08:00",
+    "checked_at": "2026-11-30T06:05+08:00",
     "mode": "rolling_24h_chart_backfill",
     "source": "China Weather city page observe24h_data.od.od2[].od26",
     "attempted_cities": 16,
@@ -20971,82 +20987,82 @@
       {
         "city": "曲靖",
         "code": "101290401",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "陆良",
         "code": "101290403",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "宜良",
         "code": "101290106",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "石林",
         "code": "101290107",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "澄江",
         "code": "101290702",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "江川",
         "code": "101290703",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "玉溪",
         "code": "101290701",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "峨山",
         "code": "101290708",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "通海",
         "code": "101290704",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "华宁",
         "code": "101290705",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "建水",
         "code": "101290303",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "蒙自",
         "code": "101290309",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "石屏",
         "code": "101290302",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "开远",
         "code": "101290307",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "弥勒",
         "code": "101290304",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       },
       {
         "city": "泸西",
         "code": "101290311",
-        "error": "invalid hourly label at index 0: '04'"
+        "error": "invalid hourly label at index 0: '05'"
       }
     ],
     "window_hours": 24,
